@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milk Snake Dynasty | Premium Ethical Milk Snake Breeder</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #8B2635;
+            --secondary: #D4A373;
+            --accent: #E9C46A;
+            --dark: #2A1810;
+            --light: #FDF6EC;
+            --text: #3D2B1F;
+            --success: #2A9D8F;
+            --facebook: #1877F2;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+
+        /* Navigation */
+        nav {
+            position: fixed; top: 0; width: 100%;
+            background: rgba(42, 24, 16, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000; padding: 1rem 0;
+            transition: all 0.3s ease;
+        }
+        .nav-container {
+            max-width: 1200px; margin: 0 auto;
+            display: flex; justify-content: space-between;
+            align-items: center; padding: 0 2rem;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif; font-size: 1.8rem;
+            color: var(--secondary); text-decoration: none;
+            display: flex; align-items: center; gap: 0.5rem;
+        }
+        .logo i { color: var(--accent); }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a {
+            color: var(--light); text-decoration: none;
+            font-weight: 400; transition: color 0.3s; position: relative;
+        }
+        .nav-links a::after {
+            content: ''; position: absolute; bottom: -5px; left: 0;
+            width: 0; height: 2px; background: var(--accent);
+            transition: width 0.3s;
+        }
+        .nav-links a:hover::after { width: 100%; }
+        .mobile-menu-btn {
+            display: none; background: none; border: none;
+            color: var(--light); font-size: 1.5rem; cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+            margin-top: 70px; height: 90vh;
+            background: linear-gradient(135deg, rgba(42,24,16,0.85) 0%, rgba(139,38,53,0.7) 100%),
+                        url('https://kimi-web-img.moonshot.cn/img/reptilesmagazine.com/e42c2d59af24a9a37d916994e2a476f4d7385786.jpg');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; color: var(--light); position: relative;
+        }
+        .hero-content h1 {
+            font-size: 4rem; margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            animation: fadeInUp 1s ease;
+        }
+        .hero-content p {
+            font-size: 1.3rem; max-width: 600px;
+            margin: 0 auto 2rem; animation: fadeInUp 1s ease 0.2s both;
+        }
+        .cta-buttons {
+            display: flex; gap: 1rem; justify-content: center;
+            animation: fadeInUp 1s ease 0.4s both; flex-wrap: wrap;
+        }
+        .btn {
+            padding: 1rem 2.5rem; border: none; border-radius: 50px;
+            font-size: 1rem; cursor: pointer; transition: all 0.3s;
+            text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem;
+            font-weight: 700;
+        }
+        .btn-primary {
+            background: var(--primary); color: white;
+        }
+        .btn-primary:hover {
+            background: #6b1d2a; transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139,38,53,0.4);
+        }
+        .btn-facebook {
+            background: var(--facebook); color: white;
+        }
+        .btn-facebook:hover {
+            background: #166fe5; transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(24,119,242,0.4);
+        }
+        .btn-secondary {
+            background: transparent; color: var(--light);
+            border: 2px solid var(--secondary);
+        }
+        .btn-secondary:hover {
+            background: var(--secondary); color: var(--dark);
+        }
+        .scroll-indicator {
+            position: absolute; bottom: 2rem; left: 50%;
+            transform: translateX(-50%); animation: bounce 2s infinite;
+            color: var(--light); font-size: 2rem;
+        }
+
+        /* Sections */
+        section { padding: 5rem 2rem; max-width: 1200px; margin: 0 auto; }
+        .section-header { text-align: center; margin-bottom: 3rem; }
+        .section-header h2 { font-size: 2.5rem; color: var(--dark); margin-bottom: 0.5rem; }
+        .section-header p { color: var(--text); opacity: 0.8; font-size: 1.1rem; }
+
+        /* About */
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+        .about-image {
+            position: relative; border-radius: 15px; overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .about-image img { width: 100%; height: auto; display: block; transition: transform 0.5s; }
+        .about-image:hover img { transform: scale(1.05); }
+        .about-content h3 { font-size: 2rem; color: var(--primary); margin-bottom: 1rem; }
+        .about-content p { margin-bottom: 1rem; font-size: 1.05rem; }
+        .stats {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 1rem; margin-top: 2rem;
+        }
+        .stat-item {
+            text-align: center; padding: 1rem; background: white;
+            border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .stat-item h4 { font-size: 2rem; color: var(--primary); }
+        .stat-item p { font-size: 0.9rem; color: var(--text); opacity: 0.8; }
+
+        /* Species Cards */
+        .species-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .species-card {
+            background: white; border-radius: 15px; overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative; display: flex; flex-direction: column;
+        }
+        .species-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .species-image {
+            height: 260px; overflow: hidden; position: relative;
+        }
+        .species-image img {
+            width: 100%; height: 100%; object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .species-card:hover .species-image img { transform: scale(1.1); }
+        .availability-badge {
+            position: absolute; top: 1rem; right: 1rem;
+            padding: 0.5rem 1rem; border-radius: 20px;
+            font-size: 0.8rem; font-weight: 700;
+            text-transform: uppercase; z-index: 10;
+        }
+        .in-stock { background: var(--success); color: white; }
+        .limited { background: var(--accent); color: var(--dark); }
+        .sold-out { background: #999; color: white; }
+        .species-info { padding: 1.5rem; flex-grow: 1; display: flex; flex-direction: column; }
+        .species-info h3 { font-size: 1.4rem; color: var(--dark); margin-bottom: 0.3rem; }
+        .scientific-name {
+            font-style: italic; color: var(--text); opacity: 0.7;
+            font-size: 0.85rem; margin-bottom: 0.5rem; display: block;
+        }
+        .morph-tags {
+            display: flex; flex-wrap: wrap; gap: 0.4rem;
+            margin-bottom: 0.8rem;
+        }
+        .tag {
+            background: var(--light); padding: 0.2rem 0.6rem;
+            border-radius: 10px; font-size: 0.72rem;
+            color: var(--dark); border: 1px solid var(--secondary);
+        }
+        .species-meta {
+            display: flex; justify-content: space-between;
+            margin: 0.5rem 0; padding: 0.5rem 0;
+            border-top: 1px solid #eee; border-bottom: 1px solid #eee;
+            font-size: 0.85rem;
+        }
+        .price-tag {
+            margin-top: auto; padding-top: 1rem;
+        }
+        .price {
+            font-size: 2rem; color: var(--primary);
+            font-weight: 700; display: block;
+        }
+        .price-note {
+            font-size: 0.8rem; color: var(--text);
+            opacity: 0.7; margin-bottom: 1rem;
+        }
+        .message-btn {
+            display: flex; align-items: center; justify-content: center;
+            gap: 0.5rem; width: 100%; padding: 0.9rem;
+            background: var(--facebook); color: white;
+            border: none; border-radius: 10px; font-size: 1rem;
+            font-weight: 700; cursor: pointer; text-decoration: none;
+            transition: all 0.3s; margin-top: 0.5rem;
+        }
+        .message-btn:hover {
+            background: #166fe5; transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(24,119,242,0.3);
+        }
+
+        /* Shipping */
+        .shipping-container {
+            background: white; border-radius: 15px;
+            padding: 3rem; box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .shipping-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem; margin-top: 2rem;
+        }
+        .shipping-card {
+            text-align: center; padding: 2rem;
+            border: 2px solid var(--light); border-radius: 10px;
+            transition: all 0.3s;
+        }
+        .shipping-card:hover {
+            border-color: var(--secondary); background: var(--light);
+        }
+        .shipping-card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem; }
+        .shipping-card h4 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+        .shipping-price {
+            font-size: 1.4rem; color: var(--primary);
+            font-weight: 700; margin: 0.5rem 0;
+        }
+
+        /* FAQ */
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item {
+            background: white; margin-bottom: 1rem;
+            border-radius: 10px; overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .faq-question {
+            padding: 1.5rem; cursor: pointer;
+            display: flex; justify-content: space-between;
+            align-items: center; font-weight: 700;
+            transition: background 0.3s;
+        }
+        .faq-question:hover { background: var(--light); }
+        .faq-question i { transition: transform 0.3s; color: var(--primary); }
+        .faq-item.active .faq-question i { transform: rotate(180deg); }
+        .faq-answer {
+            padding: 0 1.5rem; max-height: 0; overflow: hidden;
+            transition: all 0.3s ease; color: var(--text); line-height: 1.8;
+        }
+        .faq-item.active .faq-answer {
+            padding: 0 1.5rem 1.5rem; max-height: 500px;
+        }
+
+        /* Care Guide */
+        .care-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .care-card {
+            background: white; padding: 2rem;
+            border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-left: 4px solid var(--primary);
+        }
+        .care-card h4 {
+            font-size: 1.3rem; margin-bottom: 1rem;
+            color: var(--primary); display: flex;
+            align-items: center; gap: 0.5rem;
+        }
+        .care-card ul { list-style: none; padding-left: 0; }
+        .care-card li {
+            padding: 0.3rem 0; padding-left: 1.5rem;
+            position: relative;
+        }
+        .care-card li::before {
+            content: '•'; color: var(--primary);
+            position: absolute; left: 0; font-weight: bold;
+        }
+
+        /* Contact */
+        .contact-section {
+            background: var(--dark); color: var(--light);
+            border-radius: 15px; padding: 3rem; text-align: center;
+        }
+        .contact-section h2 { color: var(--secondary); margin-bottom: 1rem; }
+        .location-info {
+            margin: 2rem 0; padding: 2rem;
+            background: rgba(255,255,255,0.1); border-radius: 10px;
+            display: inline-block;
+        }
+        .location-info i {
+            font-size: 2rem; color: var(--accent); margin-bottom: 1rem;
+        }
+        .location-info p { font-size: 1.1rem; margin: 0.5rem 0; }
+
+        /* Sticky FB Button */
+        .sticky-fb {
+            position: fixed; bottom: 2rem; right: 2rem;
+            z-index: 999; background: var(--facebook);
+            color: white; width: 60px; height: 60px;
+            border-radius: 50%; display: flex;
+            align-items: center; justify-content: center;
+            font-size: 1.8rem; box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s; text-decoration: none;
+        }
+        .sticky-fb:hover {
+            transform: scale(1.1); background: #166fe5;
+            box-shadow: 0 6px 20px rgba(24,119,242,0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark); color: var(--light);
+            text-align: center; padding: 3rem 2rem; margin-top: 5rem;
+        }
+        .footer-content { max-width: 1200px; margin: 0 auto; }
+        .footer-links {
+            display: flex; justify-content: center;
+            gap: 2rem; margin: 1rem 0; flex-wrap: wrap;
+        }
+        .footer-links a {
+            color: var(--secondary); text-decoration: none;
+            transition: color 0.3s;
+        }
+        .footer-links a:hover { color: var(--accent); }
+        .disclaimer {
+            margin-top: 2rem; padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.85rem; opacity: 0.7;
+            max-width: 800px; margin-left: auto; margin-right: auto;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; position: absolute; top: 100%; left: 0;
+                width: 100%; background: var(--dark);
+                flex-direction: column; padding: 1rem; gap: 1rem;
+            }
+            .nav-links.active { display: flex; }
+            .mobile-menu-btn { display: block; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .about-grid { grid-template-columns: 1fr; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+            .stats { grid-template-columns: 1fr; }
+            section { padding: 3rem 1rem; }
+            .sticky-fb { width: 50px; height: 50px; font-size: 1.5rem; bottom: 1rem; right: 1rem; }
+        }
+
+        html { scroll-behavior: smooth; }
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--light); }
+        ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #6b1d2a; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-staff-snake"></i>
+                Milk Snake Dynasty
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#species">Available Snakes</a></li>
+                <li><a href="#shipping">Shipping</a></li>
+                <li><a href="#care">Care Guide</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Milk Snake Dynasty</h1>
+            <p>Alaska's premier ethical breeder of premium milk snakes. Specializing in rare morphs and pure locality bloodlines from our remote breeding facility in McCarthy.</p>
+            <div class="cta-buttons">
+                <a href="#species" class="btn btn-primary">View Collection</a>
+                <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="btn btn-facebook">
+                    <i class="fab fa-facebook-messenger"></i> Message Us
+                </a>
+                <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="https://kimi-web-img.moonshot.cn/img/community.morphmarket.com/2ad1795510b350bc6b98e61c4eed09412faaa341.jpeg" alt="Milk Snake Dynasty Breeding Facility">
+            </div>
+            <div class="about-content">
+                <h3>Ethical Breeding in the Alaskan Wilderness</h3>
+                <p>Founded in 2018, Milk Snake Dynasty operates from a remote, climate-controlled facility in McCarthy, Alaska. Our isolation ensures biosecurity and allows us to focus entirely on producing the healthiest, most vibrant milk snakes in North America.</p>
+                <p>We specialize in <strong>Lampropeltis triangulum</strong> subspecies and rare morphs, maintaining pure bloodlines and meticulous genetic records. Every snake is socialized from hatchling to ensure calm, handleable temperaments.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h4>8+</h4>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>800+</h4>
+                        <p>Healthy Hatchlings</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>12</h4>
+                        <p>Premium Morphs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Species Section -->
+    <section id="species">
+        <div class="section-header">
+            <h2>Premium Available Snakes</h2>
+            <p>All snakes are captive-bred (CB), feeding consistently on frozen/thawed rodents, and come with full genetic history. Prices exclude shipping. Click "Message on Facebook" to inquire about any snake.</p>
+        </div>
+        
+        <div class="species-grid">
+            <!-- Honduran Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/reptichip.com/5d7fe3dd5924598dbdb35ae31b3d67c5b0c96c53.png" alt="Honduran Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Honduran Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum hondurensis</span>
+                    <div class="morph-tags">
+                        <span class="tag">Normal/Wild Type</span>
+                        <span class="tag">Tri-color</span>
+                        <span class="tag">Large Species</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 4-5 ft</span>
+                        <span><i class="fas fa-egg"></i> 6-8 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$189.00</span>
+                        <p class="price-note">Large, robust hatchlings. Excellent for beginners.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Tangerine Honduran -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.newlands.ie/433d0421414eb1f5e4390263f56d96ea0c362c9f.webp" alt="Tangerine Honduran Milk Snake">
+                    <span class="availability-badge limited">Limited</span>
+                </div>
+                <div class="species-info">
+                    <h3>Tangerine Honduran</h3>
+                    <span class="scientific-name">L. t. hondurensis 'Tangerine'</span>
+                    <div class="morph-tags">
+                        <span class="tag">Polygenic Line</span>
+                        <span class="tag">Orange Rings</span>
+                        <span class="tag">Selectively Bred</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 4-5 ft</span>
+                        <span><i class="fas fa-egg"></i> 6-10 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$279.00</span>
+                        <p class="price-note">Bright orange bands with minimal black tipping. Premium line.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Albino Tangerine Honduran -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/cdn11.bigcommerce.com/739d60671418d91d4501b2e53ad4e24d9d5a371e.jpg" alt="Albino Tangerine Honduran Milk Snake">
+                    <span class="availability-badge limited">Limited</span>
+                </div>
+                <div class="species-info">
+                    <h3>Albino Tangerine Honduran</h3>
+                    <span class="scientific-name">L. t. hondurensis 'Albino Tangerine'</span>
+                    <div class="morph-tags">
+                        <span class="tag">Recessive</span>
+                        <span class="tag">Double Morph</span>
+                        <span class="tag">Rare</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 4-5 ft</span>
+                        <span><i class="fas fa-egg"></i> 6-8 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$389.00</span>
+                        <p class="price-note">Stunning pink/orange and white pattern. Extremely rare.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Sinaloan Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/nationalzoo.si.edu/b142f689e2cca253de2aa7dd1a1067f1b02a7fd5.jpg" alt="Sinaloan Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Sinaloan Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum sinaloae</span>
+                    <div class="morph-tags">
+                        <span class="tag">Wide Red Bands</span>
+                        <span class="tag">Hearty Eater</span>
+                        <span class="tag">Vibrant</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 3-4 ft</span>
+                        <span><i class="fas fa-egg"></i> 4-6 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$169.00</span>
+                        <p class="price-note">Mostly red body with reduced black/white bands.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Nelson's Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.reptilecentre.com/3f811189e05331139499a3f0f215f4d049d25a40.jpg" alt="Nelson's Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Nelson's Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum nelsoni</span>
+                    <div class="morph-tags">
+                        <span class="tag">Wide Black Bands</span>
+                        <span class="tag">Docile</span>
+                        <span class="tag">Classic</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 3-4 ft</span>
+                        <span><i class="fas fa-egg"></i> 4-7 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$159.00</span>
+                        <p class="price-note">Black rings 2-3x width of white rings. Very handleable.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Albino Nelson's -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/reptilepetsdirect.com/6141c1a681250bb1d2af3af8229d4cbb367e8b1a.jpg" alt="Albino Nelson's Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Albino Nelson's Milk Snake</h3>
+                    <span class="scientific-name">L. t. nelsoni 'Albino'</span>
+                    <div class="morph-tags">
+                        <span class="tag">Recessive</span>
+                        <span class="tag">Red/White/Yellow</span>
+                        <span class="tag">No Black</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 3-4 ft</span>
+                        <span><i class="fas fa-egg"></i> 4-7 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$289.00</span>
+                        <p class="price-note">Lacks black pigment. Bright red, white, and yellow bands.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Pueblan Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.bigappleherp.com/f17fe1fae9cd25c0c573ddd3bcfc19eaafe43641.jpg" alt="Pueblan Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Pueblan Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum campbelli</span>
+                    <div class="morph-tags">
+                        <span class="tag">Red Bands 2x Width</span>
+                        <span class="tag">Popular</span>
+                        <span class="tag">Beginner Friendly</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 2.5-3 ft</span>
+                        <span><i class="fas fa-egg"></i> 4-6 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$149.00</span>
+                        <p class="price-note">Often confused with coral snakes. Red bands double width of black/white.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Apricot Pueblan -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/tailsandscales.ca/689e647b726396fbdf5e4103f54a89afc20f6072.png" alt="Apricot Pueblan Milk Snake">
+                    <span class="availability-badge limited">Limited</span>
+                </div>
+                <div class="species-info">
+                    <h3>Apricot Pueblan Milk Snake</h3>
+                    <span class="scientific-name">L. t. campbelli 'Apricot'</span>
+                    <div class="morph-tags">
+                        <span class="tag">Selectively Bred</span>
+                        <span class="tag">Pastel Orange</span>
+                        <span class="tag">Soft Coloration</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 2.5-3 ft</span>
+                        <span><i class="fas fa-egg"></i> 4-6 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$349.00</span>
+                        <p class="price-note">Soft apricot/orange bands instead of bright red. Premium line.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mexican Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.sariverauthority.org/35cf1167ee35826b26e138863f20e18d5fed6a04.jpg" alt="Mexican Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Mexican Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis annulata</span>
+                    <div class="morph-tags">
+                        <span class="tag">Small Species</span>
+                        <span class="tag">Bright Bands</span>
+                        <span class="tag">Compact</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 1.5-2.5 ft</span>
+                        <span><i class="fas fa-egg"></i> 3-5 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$179.00</span>
+                        <p class="price-note">One of the smallest milk snakes. Ideal for limited space.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Black Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img1.wsimg.com/04f308c4d3b94d50d8f6917f00cf8c0782059dde" alt="Black Milk Snake">
+                    <span class="availability-badge limited">Limited</span>
+                </div>
+                <div class="species-info">
+                    <h3>Black Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum gaigeae</span>
+                    <div class="morph-tags">
+                        <span class="tag">Melanistic Adult</span>
+                        <span class="tag">Large</span>
+                        <span class="tag">Dramatic Change</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 4-6 ft</span>
+                        <span><i class="fas fa-egg"></i> 6-10 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$449.00</span>
+                        <p class="price-note">Hatchlings are tri-color; adults turn solid black/brown. Rare transformation.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Red Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/upload.wikimedia.org/cea62259c5d4fa5b4edfdc45817a46a5087c9762.jpg" alt="Red Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Red Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum syspila</span>
+                    <div class="morph-tags">
+                        <span class="tag">Saddle Pattern</span>
+                        <span class="tag">Distinctive Head</span>
+                        <span class="tag">Unique</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 2-3 ft</span>
+                        <span><i class="fas fa-egg"></i> 4-6 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$199.00</span>
+                        <p class="price-note">Red restricted to dorsal saddles. Red head with black/white snout.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Stuart's Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/undergroundreptiles.com/30bb7e8e85208160faaeda9891f7ba5dcb5179e7.jpg" alt="Stuart's Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Stuart's Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum stuarti</span>
+                    <div class="morph-tags">
+                        <span class="tag">Stout Body</span>
+                        <span class="tag">Wide Red Rings</span>
+                        <span class="tag">Robust</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 3-4 ft</span>
+                        <span><i class="fas fa-egg"></i> 5-8 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$249.00</span>
+                        <p class="price-note">Stout build with wide red rings and narrow black/white bands.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+
+            <!-- Eastern Milk Snake -->
+            <div class="species-card">
+                <div class="species-image">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.reptilesncritters.com/61f812c11846af1c28e36985d2532368c6d6ab8a.jpg" alt="Eastern Milk Snake">
+                    <span class="availability-badge in-stock">In Stock</span>
+                </div>
+                <div class="species-info">
+                    <h3>Eastern Milk Snake</h3>
+                    <span class="scientific-name">Lampropeltis triangulum triangulum</span>
+                    <div class="morph-tags">
+                        <span class="tag">Native Species</span>
+                        <span class="tag">Checkered Pattern</span>
+                        <span class="tag">Hardy</span>
+                    </div>
+                    <div class="species-meta">
+                        <span><i class="fas fa-ruler-horizontal"></i> 2-3.5 ft</span>
+                        <span><i class="fas fa-egg"></i> 4-8 eggs</span>
+                        <span><i class="fas fa-calendar"></i> 2025 CB</span>
+                    </div>
+                    <div class="price-tag">
+                        <span class="price">$139.00</span>
+                        <p class="price-note">Classic checkered brown/gray pattern. Extremely hardy and adaptable.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn">
+                        <i class="fab fa-facebook-messenger"></i> Message on Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shipping Section -->
+    <section id="shipping">
+        <div class="section-header">
+            <h2>Shipping Information</h2>
+            <p>We ship nationwide across the USA and internationally to select countries. All shipments are live-arrival guaranteed.</p>
+        </div>
+        
+        <div class="shipping-container">
+            <div class="shipping-grid">
+                <div class="shipping-card">
+                    <i class="fas fa-box-open"></i>
+                    <h4>Domestic USA</h4>
+                    <div class="shipping-price">$59.99</div>
+                    <p>Insulated box with heat/cool packs. FedEx Priority Overnight to your nearest hub or home address.</p>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn" style="margin-top: 1rem;">
+                        <i class="fab fa-facebook-messenger"></i> Inquire
+                    </a>
+                </div>
+                <div class="shipping-card">
+                    <i class="fas fa-plane"></i>
+                    <h4>International</h4>
+                    <div class="shipping-price">$175-$325</div>
+                    <p>Available to Canada, EU, UK, and Japan. CITES documentation included where required.</p>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn" style="margin-top: 1rem;">
+                        <i class="fab fa-facebook-messenger"></i> Inquire
+                    </a>
+                </div>
+                <div class="shipping-card">
+                    <i class="fas fa-snowflake"></i>
+                    <h4>Alaska Local</h4>
+                    <div class="shipping-price">$34.99</div>
+                    <p>Specialized cold-weather packaging. Same-day delivery within 100 miles of McCarthy.</p>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn" style="margin-top: 1rem;">
+                        <i class="fab fa-facebook-messenger"></i> Inquire
+                    </a>
+                </div>
+                <div class="shipping-card">
+                    <i class="fas fa-shield-halved"></i>
+                    <h4>Live Arrival Guarantee</h4>
+                    <div class="shipping-price">100%</div>
+                    <p>If your snake arrives deceased or ill, we replace or refund. Photo evidence required within 2 hours.</p>
+                    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="message-btn" style="margin-top: 1rem;">
+                        <i class="fab fa-facebook-messenger"></i> Details
+                    </a>
+                </div>
+            </div>
+            
+            <div style="margin-top: 2rem; padding: 1.5rem; background: var(--light); border-radius: 10px; border-left: 4px solid var(--primary);">
+                <h4 style="margin-bottom: 0.5rem; color: var(--primary);"><i class="fas fa-circle-info"></i> Shipping Policy</h4>
+                <p>We ship Monday-Wednesday only to avoid weekend holds. Weather holds may apply for extreme temperatures. All snakes are packed in breathable bags with paper substrate and appropriate heat or cool packs depending on destination climate. Tracking numbers are sent via Facebook Messenger once shipped.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Care Guide -->
+    <section id="care">
+        <div class="section-header">
+            <h2>Care Guide</h2>
+            <p>Quick reference for new milk snake owners. Detailed care sheets included with every purchase.</p>
+        </div>
+        
+        <div class="care-grid">
+            <div class="care-card">
+                <h4><i class="fas fa-house-chimney"></i> Housing</h4>
+                <ul>
+                    <li>Juveniles: 10-gallon or equivalent (20x10x12")</li>
+                    <li>Adults (small species): 20-gallon long</li>
+                    <li>Adults (large species): 40-gallon breeder</li>
+                    <li>Secure locking lid mandatory</li>
+                    <li>Two hides (warm and cool side)</li>
+                </ul>
+            </div>
+            <div class="care-card">
+                <h4><i class="fas fa-temperature-half"></i> Temperature</h4>
+                <ul>
+                    <li>Ambient: 75-80°F (24-27°C)</li>
+                    <li>Hot spot: 84-86°F (29-30°C)</li>
+                    <li>Night drop: 70-75°F acceptable</li>
+                    <li>Use thermostat-controlled heat mat or CHE</li>
+                    <li>UVB optional but beneficial</li>
+                </ul>
+            </div>
+            <div class="care-card">
+                <h4><i class="fas fa-droplet"></i> Humidity & Water</h4>
+                <ul>
+                    <li>Humidity: 40-60%</li>
+                    <li>Provide fresh water daily in heavy bowl</li>
+                    <li>Mist enclosure if shedding issues occur</li>
+                    <li>Substrate: Aspen shavings or coconut husk</li>
+                    <li>Spot clean weekly; full clean monthly</li>
+                </ul>
+            </div>
+            <div class="care-card">
+                <h4><i class="fas fa-utensils"></i> Feeding</h4>
+                <ul>
+                    <li>Diet: Frozen/thawed mice appropriate to girth</li>
+                    <li>Juveniles: Every 5-7 days</li>
+                    <li>Adults: Every 7-10 days</li>
+                    <li>Always feed in enclosure to reduce stress</li>
+                    <li>Can refuse meals during breeding season</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know before bringing home your milk snake.</p>
+        </div>
+        
+        <div class="faq-container">
+            <div class="faq-item active">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Are milk snakes venomous or dangerous?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p><strong>No, milk snakes are completely non-venomous.</strong> They are harmless colubrids in the kingsnake family (Lampropeltis). Their red, black, and yellow/white banding mimics the venomous coral snake as a defense mechanism (Batesian mimicry). Remember the rhyme: "Red on yellow, kills a fellow; red on black, venom lack." Milk snakes have red bands touching black bands, not yellow. Their bites are harmless and rarely break skin.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>How long do milk snakes live?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>With proper care, milk snakes typically live <strong>15-20 years</strong> in captivity. Some individuals have been documented living over 25 years. Their longevity makes them a significant commitment, so ensure you are prepared for long-term care before purchasing.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>What size enclosure does my milk snake need?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Enclosure size depends on the species:</p>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                        <li><strong>Small species</strong> (Mexican, Eastern): 24"x18"x18" minimum</li>
+                        <li><strong>Medium species</strong> (Nelson's, Sinaloan, Pueblan): 36"x18"x18" minimum</li>
+                        <li><strong>Large species</strong> (Honduran, Black): 48"x18"x18" or 36"x24"x24" minimum</li>
+                    </ul>
+                    <p style="margin-top: 0.5rem;">Always provide a secure, escape-proof enclosure with a locking lid. Milk snakes are excellent climbers and escape artists.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>What do milk snakes eat?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>In captivity, milk snakes thrive on <strong>frozen/thawed rodents</strong>. We strongly recommend frozen/thawed over live prey for safety:</p>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                        <li>Hatchlings: Pinky mice</li>
+                        <li>Juveniles: Fuzzy to hopper mice</li>
+                        <li>Adults: Adult mice or small rats depending on snake size</li>
+                    </ul>
+                    <p style="margin-top: 0.5rem;">Feed prey items approximately 1-1.5x the widest part of the snake's body. All our snakes are established on frozen/thawed before shipping.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>How often should I handle my milk snake?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>We recommend handling <strong>2-3 times per week</strong> for 10-15 minutes per session. This maintains tameness without causing stress. Avoid handling for 48 hours after feeding to prevent regurgitation. Also avoid handling during shedding (eyes turn blue/cloudy) as their vision is impaired and they may be defensive.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Do you ship in winter or extreme weather?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we ship year-round from Alaska using specialized packaging. For cold weather, we use <strong>72-hour heat packs</strong> and insulated foam boxes. For hot weather, we use <strong>cold packs</strong> and may require hub pickup instead of home delivery. We monitor weather at both origin and destination and will delay shipping if conditions are unsafe. Your snake's safety is our priority.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>What is your health guarantee?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>We offer a <strong>7-day health guarantee</strong> and a <strong>live arrival guarantee</strong> on all shipments. If your snake arrives deceased, you must notify us with photos within 2 hours of delivery for a replacement or refund. For health issues within 7 days, we require documentation from a qualified reptile veterinarian. Our snakes are parasite-free, mite-free, and feeding consistently before sale.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Can I visit your facility in McCarthy, Alaska?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Due to our remote location and biosecurity protocols, we do not offer public tours. McCarthy is accessible only via the McCarthy Road (a 60-mile gravel road) or by air taxi from Chitina. We are located at Mile 60 Edgerton Highway. All transactions and communications are handled through our Facebook page. Local pickups can be arranged for Alaska residents by appointment only.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Do milk snakes make good pets for beginners?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p><strong>Yes!</strong> Milk snakes are excellent beginner snakes. They are generally docile, easy to care for, and have straightforward dietary needs. We particularly recommend the <strong>Mexican Milk Snake</strong> (small size) or <strong>Pueblan Milk Snake</strong> (hardy and docile) for first-time owners. Hondurans are also great but grow larger and require more space. Their main defense is musking (releasing a foul odor) rather than biting.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>How do I pay for my snake?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>We accept payment via <strong>Facebook Messenger</strong> using PayPal, Venmo, or Zelle. A 25% non-refundable deposit is required to hold any snake. Full payment is due before shipping. We do not accept checks or money orders. All prices are in USD.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    <span>Why are your prices $300-$600?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Our pricing reflects <strong>premium captive-bred quality</strong>. Each snake is:</p>
+                    <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                        <li>Socialized from hatchling for calm temperament</li>
+                        <li>Established on frozen/thawed rodents (no live feeding required)</li>
+                        <li>Comes with full genetic history and locality documentation</li>
+                        <li>Health-checked and parasite-free</li>
+                        <li>Shipped with live-arrival guarantee and post-purchase support</li>
+                    </ul>
+                    <p style="margin-top: 0.5rem;">We are not a mass-production facility. Our remote Alaskan location allows us to focus on quality over quantity. You are investing in a healthy, long-lived animal with documented genetics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-section">
+            <h2>Get In Touch</h2>
+            <p>All inquiries and orders are handled exclusively through Facebook Messenger. We do not use email or phone to ensure prompt, documented communication.</p>
+            
+            <div class="location-info">
+                <i class="fas fa-location-dot"></i>
+                <p><strong>Milk Snake Dynasty</strong></p>
+                <p>Mile 60 Edgerton Highway</p>
+                <p>McCarthy, AK 99588</p>
+                <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">Remote Alaskan Breeding Facility</p>
+            </div>
+            
+            <div style="margin-top: 2rem;">
+                <p style="margin-bottom: 1rem; font-size: 1.1rem;">Click below to start a conversation directly in Facebook Messenger:</p>
+                <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="btn btn-facebook" style="padding: 1.2rem 3rem; font-size: 1.1rem;">
+                    <i class="fab fa-facebook-messenger"></i> Open Messenger Chat
+                </a>
+            </div>
+            
+            <div style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.8;">
+                <p><i class="fas fa-clock"></i> Response time: Usually within 24 hours</p>
+                <p><i class="fas fa-calendar-check"></i> Order processing: 1-2 business days</p>
+                <p><i class="fas fa-hand-holding-dollar"></i> Payment: PayPal, Venmo, Zelle via Messenger</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Facebook Button -->
+    <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank" class="sticky-fb" title="Message us on Facebook Messenger">
+        <i class="fab fa-facebook-messenger"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3 style="font-family: 'Playfair Display', serif; color: var(--secondary); margin-bottom: 1rem;">
+                <i class="fas fa-staff-snake"></i> Milk Snake Dynasty
+            </h3>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#species">Available Snakes</a>
+                <a href="#shipping">Shipping</a>
+                <a href="#care">Care Guide</a>
+                <a href="#faq">FAQ</a>
+                <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank">Facebook Page</a>
+                <a href="https://www.facebook.com/share/17zchpAoBz/?mibextid=wwXIfr" target="_blank">Messenger</a>
+            </div>
+            <p style="margin: 1rem 0; opacity: 0.8;">Mile 60 Edgerton Highway, McCarthy, AK 99588</p>
+            <div class="disclaimer">
+                <p>Milk Snake Dynasty is a licensed reptile breeding facility operating under Alaska state wildlife regulations. All snakes are captive-bred (CB) and legally produced. Buyers are responsible for knowing and complying with their local laws regarding reptile ownership. We do not sell venomous species. Photos are representative of the morphs offered.</p>
+                <p style="margin-top: 1rem;">&copy; 2026 Milk Snake Dynasty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // FAQ Accordion
+        function toggleFaq(element) {
+            const item = element.parentElement;
+            const wasActive = item.classList.contains('active');
+            
+            document.querySelectorAll('.faq-item').forEach(faq => {
+                faq.classList.remove('active');
+            });
+            
+            if (!wasActive) {
+                item.classList.add('active');
+            }
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(42, 24, 16, 0.98)';
+                navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.3)';
+            } else {
+                navbar.style.background = 'rgba(42, 24, 16, 0.95)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.species-card, .care-card, .shipping-card').forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = `all 0.6s ease ${index * 0.1}s`;
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
